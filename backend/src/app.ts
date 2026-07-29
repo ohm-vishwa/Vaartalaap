@@ -7,7 +7,7 @@ import userRoutes from "./routes/userRoutes";
 const app = express();
 
 app.get("/health", (req, res) => {
-  res.json({ ststus: "ok", message: "Server is running ✅" });
+  res.json({ status: "ok", message: "Server is running ✅" });
 });
 
 app.use("/api/auth", authRoutes);
